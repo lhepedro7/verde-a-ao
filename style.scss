@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F1F8E9;
+
+  header {
+    // border: solid red;
+    background-color: #66bb6a;
+    height: 11vh;
+    //padding-top: 25px;
+
+    .verdtop {
+      margin-top: 10px;
+      display: inline-block;
+      font-size: 6vh;
+      color: white;
+      margin-left: 9vw;
+      font-family: "Sansita Swashed", system-ui;
+    }
+
+    nav {
+      // border: solid red;
+      display: inline-block;
+      width: 25vw;
+      margin-left: 75vh;
+
+
+      a {
+        // border: solid red;
+        margin-left: 29%;
+        text-decoration: none;
+        color: white;
+        font-family: "Roboto", sans-serif;
+      }
+    }
+  }
+
+
+  main {
+    .primeira {
+      background-image: url(/assets/background.png);
+      //background-repeat: no-repeat;
+      //border: solid red;
+      background-size: cover;
+      height: 35vw;
+      text-align: center;
+      padding-top: 23vh;
+
+      h1 {
+        margin-bottom: 2%;
+        //  border: solid red;
+        font-size: 10vh;
+        font-family: "Sansita Swashed", system-ui;
+        color: white;
+      }
+
+      p {
+        width: 37%;
+        //  border: solid red;
+        margin-left: 32%;
+        color: white;
+        font-family: "Roboto", sans-serif;
+      }
+
+      .btn1 {
+        border: none;
+        margin-top: 2%;
+        height: 10vh;
+        width: 23%;
+        font-size: 2.7vh;
+        border-radius: 10vw;
+        color: #ffff;
+        background-color: #66bb6a;
+        cursor: pointer;
+      }
+    }
+
+    .segunda {
+      display: inline-block;
+      width: 100%;
+      height: 100%;
+      // border: solid red;
+      padding: 2.5%;
+      // padding-left: 1%;
+
+      article {
+        display: inline-block;
+        margin-left: 4%;
+        border: solid #ffff;
+        border-radius: 35px;
+        width: 20%;
+        height: 25vw;
+        background-color: #ffffff;
+
+        img {
+          // border: solid red;
+          width: 100%;
+          border-radius: 32px;
+          margin-bottom: 1rem;
+
+        }
+        .cards {
+          text-align: center;
+          //height: 15%;
+          //border: solid red;
+          margin-bottom: 1rem;
+          font-size: 1.5vw;
+          font-family: "Roboto", sans-serif;
+        }
+        h3 {
+          border: solid #ffff;
+          text-align: center; //<-- Oi não sei quem vai corrigir esse código mas eu esquesi se podia usar o text-align então se não pode desculpas sinceras --> 
+          margin-bottom: 1rem;
+          width: 92%;
+          margin-left: 1rem;
+        }
+        .btn2 {
+          // margin-top: 5%;
+          border: none;
+          margin-left: 27%;
+          height: 44px;
+          width: 17vh;
+          font-size: 24px;
+          border-radius: 20px;
+          color: #ffff;
+          background-color: #66bb6a;
+          cursor: pointer;
+          font-family: "Roboto", sans-serif;
+        }
+
+      }
+
+    }
+
+  }
+}
